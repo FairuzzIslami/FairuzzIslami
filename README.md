@@ -4,8 +4,6 @@
 
 <p> <img src="https://komarev.com/ghpvc/?username=FairuzzIslami&label=Profile%20views&color=232323&style=flat-square" alt="FairuzzIslami" /> </p>
 
-<p> <img src="https://raw.githubusercontent.com/FairuzzIslami/FairuzzIslami/main/myProfile.jpg" alt="Fairuz Aqila Islami Banner" width="100%" /> </p> </div>
-
 ---
 
 ```php
