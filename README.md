@@ -44,11 +44,6 @@ $developer = [
 ---
 
 ### 📊 GitHub Profile & Stats
-
-<div align="center"> <a href="https://githubcard.com/FairuzzIslami/card?utm_source=github&utm_medium=readme&template=pro-terminal"> <img src="https://githubcard.com/FairuzzIslami.svg?template=pro-terminal" alt="GitHub profile card" /> </a> </div>
-
-<br/>
-
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=FairuzzIslami&show_icons=true&theme=tokyonight&hide_border=true&title_color=F6B90E&icon_color=F6B90E" alt="GitHub Stats" height="165"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FairuzzIslami&layout=compact&theme=tokyonight&hide_border=true&title_color=F6B90E" alt="Top Languages" height="165"/> </p>
 
 <div align="center"> <a href="https://git.io/streak-stats"> <img src="https://streak-stats.demolab.com?user=FairuzzIslami&theme=tokyonight&hide_border=true&ring=F6B90E&fire=F6B90E&currStreakLabel=F6B90E&v=1" alt="GitHub Streak" /> </a> </div>
